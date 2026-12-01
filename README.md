@@ -106,7 +106,7 @@ I'm an aspiring developer from India passionate about Artificial Intelligence, s
     <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" height="35" alt="GitHub" />
   </a>
   &nbsp;
-  <a href="https://rahumanportfolio-80kx2afm8-isbandurahuman-rs-projects.vercel.app/index.html" target="_blank">
+  <a href="https://rahumanportfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" height="35" alt="Portfolio" />
   </a>
   &nbsp;
